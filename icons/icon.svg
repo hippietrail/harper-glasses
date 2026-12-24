@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="squiggle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="50%" stop-color="#ff7a1a"/>
+      <stop offset="100%" stop-color="#ffb400"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed Superellipse Badge (matches Harper's outer size) -->
+  <rect x="0" y="0" width="128" height="128" rx="36" ry="36" fill="#ffffff"/>
+
+  <!-- Inner artwork scaled to ~68% width for matching white margin -->
+  <g transform="translate(64, 64) scale(0.76) translate(-64, -64)">
+    <!-- Left Eyebrow -->
+    <path d="M23,41 Q39,35 55,41" fill="none" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Right Raised Eyebrow -->
+    <path d="M73,37 Q91,25 106,36" fill="none" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- Rectangular Glasses Frames -->
+    <!-- Left Lens -->
+    <rect x="19" y="51" width="38" height="24" rx="6" ry="6" fill="none" stroke="#111111" stroke-width="5.5"/>
+    <!-- Right Lens -->
+    <rect x="71" y="51" width="38" height="24" rx="6" ry="6" fill="none" stroke="#111111" stroke-width="5.5"/>
+    <!-- Bridge -->
+    <path d="M57,55 Q64,53 71,55" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+    <!-- Side Lugs -->
+    <line x1="14" y1="57" x2="19" y2="57" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+    <line x1="109" y1="57" x2="114" y2="57" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Full-Width Squiggly Underline -->
+    <path d="M18,91 Q23.75,85 29.5,91 T41,91 T52.5,91 T64,91 T75.5,91 T87,91 T98.5,91 T110,91"
+          fill="none" stroke="url(#squiggle-grad)" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,3 +1,5 @@
+![Harper Glasses Extension](banner.jpg)
+
 # Harper Glasses Extension
 
 A Chrome extension that adds a popup textarea for checking text on read-only websites using the Harper grammar checker.
@@ -47,6 +49,7 @@ just dev-chrome-plugin
 
 - `content.js` - Main extension logic with Harper detection
 - `manifest.json` - Extension configuration
+- `popup.html` / `popup.js` - Extension toolbar popup UI
 
 ## Troubleshooting
 
